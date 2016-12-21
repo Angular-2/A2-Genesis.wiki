@@ -10,7 +10,7 @@
 ### AVALANCHE APP
 
 EX:
-https://www.avalanche.ca/map
-https://www.nwac.us/
-http://avalanche.state.co.us/
+- https://www.avalanche.ca/map
+- https://www.nwac.us/
+- http://avalanche.state.co.us/
 
